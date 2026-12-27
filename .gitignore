@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+fraudshield.db
+fraud_model.joblib
+.env
+.pytest_cache/
